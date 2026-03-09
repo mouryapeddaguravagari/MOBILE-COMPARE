@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MobiVerse – Explore & Compare Smartphones</title>
+  <meta name="description" content="Discover, filter, and compare the latest smartphones by price, RAM, ROM, brand, battery, and more. Your ultimate mobile phone guide." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <span class="logo-icon">📱</span>
+        <span class="logo-text">Mobi<span class="logo-accent">Verse</span></span>
+      </a>
+      <div class="nav-links">
+        <a href="#catalog" class="nav-link">Catalog</a>
+        <a href="#compare" class="nav-link">Compare</a>
+        <a href="#brands" class="nav-link">Brands</a>
+      </div>
+      <div class="nav-search">
+        <input type="text" id="globalSearch" placeholder="Search mobiles..." class="nav-search-input" />
+        <span class="search-icon">🔍</span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-orb hero-orb-1"></div>
+      <div class="hero-orb hero-orb-2"></div>
+      <div class="hero-orb hero-orb-3"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        <span>2025 Latest Collection</span>
+      </div>
+      <h1 class="hero-title">
+        Find Your <span class="gradient-text">Perfect</span><br/>
+        Smartphone, Effortlessly.
+      </h1>
+      <p class="hero-subtitle">
+        Browse 50+ smartphones. Filter by price, RAM, ROM, battery, display & more.
+        Compare side-by-side and make the smartest choice.
+      </p>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-num" data-target="50">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Mobiles</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="12">0</span>
+          <span class="stat-label">Brands</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="8">0</span>
+          <span class="stat-label">Filters</span>
+        </div>
+      </div>
+      <div class="hero-cta">
+        <a href="#catalog" class="btn-primary">
+          <span>Explore Catalog</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#compare" class="btn-secondary">Compare Now</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="phone-showcase">
+        <div class="phone-card-hero card-1">
+          <div class="phone-screen">
+            <div class="phone-notch"></div>
+            <div class="phone-screen-content">
+              <div class="screen-bar"></div>
+              <div class="screen-bar short"></div>
+              <div class="screen-grid">
+                <div class="screen-app app-purple"></div>
+                <div class="screen-app app-blue"></div>
+                <div class="screen-app app-pink"></div>
+                <div class="screen-app app-green"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="phone-card-hero card-2">
+          <div class="phone-screen">
+            <div class="phone-notch"></div>
+          </div>
+        </div>
+        <div class="phone-card-hero card-3">
+          <div class="phone-screen">
+            <div class="phone-notch"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BRANDS STRIP -->
+  <section class="brands-strip" id="brands">
+    <div class="brands-label">Trusted Brands</div>
+    <div class="brands-scroll">
+      <div class="brands-track">
+        <span class="brand-chip">Samsung</span>
+        <span class="brand-chip">Apple</span>
+        <span class="brand-chip">OnePlus</span>
+        <span class="brand-chip">Xiaomi</span>
+        <span class="brand-chip">Google</span>
+        <span class="brand-chip">Motorola</span>
+        <span class="brand-chip">Realme</span>
+        <span class="brand-chip">Vivo</span>
+        <span class="brand-chip">OPPO</span>
+        <span class="brand-chip">Nothing</span>
+        <span class="brand-chip">iQOO</span>
+        <span class="brand-chip">Sony</span>
+        <span class="brand-chip">Samsung</span>
+        <span class="brand-chip">Apple</span>
+        <span class="brand-chip">OnePlus</span>
+        <span class="brand-chip">Xiaomi</span>
+        <span class="brand-chip">Google</span>
+        <span class="brand-chip">Motorola</span>
+        <span class="brand-chip">Realme</span>
+        <span class="brand-chip">Vivo</span>
+        <span class="brand-chip">OPPO</span>
+        <span class="brand-chip">Nothing</span>
+        <span class="brand-chip">iQOO</span>
+        <span class="brand-chip">Sony</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATALOG SECTION -->
+  <section class="catalog-section" id="catalog">
+    <div class="catalog-container">
+      
+      <!-- FILTER SIDEBAR -->
+      <aside class="filter-sidebar" id="filterSidebar">
+        <div class="filter-header">
+          <h2 class="filter-title">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
+            Filters
+          </h2>
+          <button class="filter-reset" id="resetFilters">Reset All</button>
+        </div>
+
+        <!-- Active Tags -->
+        <div class="active-filters" id="activeFilters"></div>
+
+        <!-- Brand Filter -->
+        <div class="filter-group">
+          <h3 class="filter-group-title">Brand</h3>
+          <div class="brand-grid" id="brandFilter">
+            <label class="brand-tag"><input type="checkbox" value="Samsung" /> Samsung</label>
+            <label class="brand-tag"><input type="checkbox" value="Apple" /> Apple</label>
+            <label class="brand-tag"><input type="checkbox" value="OnePlus" /> OnePlus</label>
+            <label class="brand-tag"><input type="checkbox" value="Xiaomi" /> Xiaomi</label>
+            <label class="brand-tag"><input type="checkbox" value="Google" /> Google</label>
+            <label class="brand-tag"><input type="checkbox" value="Motorola" /> Motorola</label>
+            <label class="brand-tag"><input type="checkbox" value="Realme" /> Realme</label>
+            <label class="brand-tag"><input type="checkbox" value="Vivo" /> Vivo</label>
+            <label class="brand-tag"><input type="checkbox" value="OPPO" /> OPPO</label>
+            <label class="brand-tag"><input type="checkbox" value="Nothing" /> Nothing</label>
+            <label class="brand-tag"><input type="checkbox" value="iQOO" /> iQOO</label>
+            <label class="brand-tag"><input type="checkbox" value="Sony" /> Sony</label>
+          </div>
+        </div>
+
+        <!-- Price Range -->
+        <div class="filter-group">
+          <h3 class="filter-group-title">Price Range (₹)</h3>
+          <div class="range-display">
+            <span id="priceMin">₹5,000</span>
+            <span id="priceMax">₹1,50,000</span>
+          </div>
+          <div class="dual-range">
+            <input type="range" id="priceRangeMin" class="range-slider" min="5000" max="150000" value="5000" step="1000" />
+            <input type="range" id="priceRangeMax" class="range-slider" min="5000" max="150000" value="150000" step="1000" />
+          </div>
+          <div class="price-presets">
+            <button class="preset-btn" data-min="5000" data-max="15000">Under ₹15K</button>
+            <button class="preset-btn" data-min="15000" data-max="30000">₹15K–30K</button>
+            <button class="preset-btn" data-min="30000" data-max="60000">₹30K–60K</button>
+            <button class="preset-btn" data-min="60000" data-max="150000">₹60K+</button>
+          </div>
+        </div>
+
+        <!-- RAM Filter -->
+        <div class="filter-group">
+          <h3 class="filter-group-title">RAM</h3>
+          <div class="chip-group" id="ramFilter">
+            <label class="spec-chip"><input type="checkbox" value="4" /> 4 GB</label>
+            <label class="spec-chip"><input type="checkbox" value="6" /> 6 GB</label>
+            <label class="spec-chip"><input type="checkbox" value="8" /> 8 GB</label>
+            <label class="spec-chip"><input type="checkbox" value="12" /> 12 GB</label>
+            <label class="spec-chip"><input type="checkbox" value="16" /> 16 GB</label>
+          </div>
+        </div>
+
+        <!-- Storage Filter -->
+        <div class="filter-group">
+          <h3 class="filter-group-title">Storage (ROM)</h3>
+          <div class="chip-group" id="romFilter">
+            <label class="spec-chip"><input type="checkbox" value="64" /> 64 GB</label>
+            <label class="spec-chip"><input type="checkbox" value="128" /> 128 GB</label>
+            <label class="spec-chip"><input type="checkbox" value="256" /> 256 GB</label>
+            <label class="spec-chip"><input type="checkbox" value="512" /> 512 GB</label>
+            <label class="spec-chip"><input type="checkbox" value="1024" /> 1 TB</label>
+          </div>
+        </div>
+
+        <!-- Battery Filter -->
+        <div class="filter-group">
+          <h3 class="filter-group-title">Battery</h3>
+          <div class="chip-group" id="batteryFilter">
+            <label class="spec-chip"><input type="checkbox" value="3000" /> 3000+ mAh</label>
+            <label class="spec-chip"><input type="checkbox" value="4000" /> 4000+ mAh</label>
+            <label class="spec-chip"><input type="checkbox" value="5000" /> 5000+ mAh</label>
+            <label class="spec-chip"><input type="checkbox" value="6000" /> 6000+ mAh</label>
+          </div>
+        </div>
+
+        <!-- Display Size -->
+        <div class="filter-group">
+          <h3 class="filter-group-title">Display Size</h3>
+          <div class="chip-group" id="displayFilter">
+            <label class="spec-chip"><input type="checkbox" value="small" /> Under 6.0"</label>
+            <label class="spec-chip"><input type="checkbox" value="medium" /> 6.0"–6.5"</label>
+            <label class="spec-chip"><input type="checkbox" value="large" /> 6.5"+</label>
+          </div>
+        </div>
+
+        <!-- 5G Filter -->
+        <div class="filter-group">
+          <h3 class="filter-group-title">Network</h3>
+          <div class="toggle-filter">
+            <label class="toggle-label" for="filter5G">
+              <span>5G Only</span>
+              <div class="toggle-switch">
+                <input type="checkbox" id="filter5G" />
+                <span class="toggle-track"></span>
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <!-- Sort By -->
+        <div class="filter-group">
+          <h3 class="filter-group-title">Sort By</h3>
+          <select class="sort-select" id="sortSelect">
+            <option value="default">Featured</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="ram-desc">RAM: High to Low</option>
+            <option value="battery-desc">Battery: High to Low</option>
+            <option value="rating-desc">Rating: High to Low</option>
+          </select>
+        </div>
+      </aside>
+
+      <!-- MAIN CATALOG -->
+      <main class="catalog-main">
+        <div class="catalog-topbar">
+          <div class="results-info">
+            <span id="resultCount">50</span> mobiles found
+          </div>
+          <div class="view-toggle">
+            <button class="view-btn active" id="gridViewBtn" title="Grid View">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+            </button>
+            <button class="view-btn" id="listViewBtn" title="List View">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+            </button>
+          </div>
+          <button class="mobile-filter-btn" id="mobileFilterBtn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
+            Filters
+          </button>
+        </div>
+
+        <div class="mobile-grid" id="mobileGrid">
+          <!-- Cards injected by JS -->
+        </div>
+
+        <div class="no-results hidden" id="noResults">
+          <div class="no-results-icon">📱</div>
+          <h3>No mobiles found</h3>
+          <p>Try adjusting your filters or search term</p>
+          <button class="btn-primary" onclick="document.getElementById('resetFilters').click()">Reset Filters</button>
+        </div>
+      </main>
+    </div>
+  </section>
+
+  <!-- COMPARE SECTION -->
+  <section class="compare-section" id="compare">
+    <div class="section-header">
+      <h2 class="section-title">Compare <span class="gradient-text">Side by Side</span></h2>
+      <p class="section-subtitle">Select up to 3 phones from the catalog to compare their specifications</p>
+    </div>
+    <div class="compare-tray" id="compareTray">
+      <div class="compare-slot empty" id="compareSlot0">
+        <div class="slot-placeholder">
+          <span class="slot-plus">+</span>
+          <span>Add Phone</span>
+        </div>
+      </div>
+      <div class="compare-slot empty" id="compareSlot1">
+        <div class="slot-placeholder">
+          <span class="slot-plus">+</span>
+          <span>Add Phone</span>
+        </div>
+      </div>
+      <div class="compare-slot empty" id="compareSlot2">
+        <div class="slot-placeholder">
+          <span class="slot-plus">+</span>
+          <span>Add Phone</span>
+        </div>
+      </div>
+    </div>
+    <div class="compare-table-wrapper" id="compareTableWrapper">
+      <table class="compare-table" id="compareTable">
+        <!-- Injected by JS -->
+      </table>
+    </div>
+  </section>
+
+  <!-- DETAIL MODAL -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="detailModal">
+      <button class="modal-close" id="modalClose">✕</button>
+      <div class="modal-content" id="modalContent">
+        <!-- Injected by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- COMPARE FLOATING BAR -->
+  <div class="compare-bar" id="compareBar">
+    <div class="compare-bar-phones" id="compareBarPhones"></div>
+    <button class="compare-bar-btn" id="compareBarBtn">Compare Now</button>
+    <button class="compare-bar-clear" id="compareBarClear">✕ Clear</button>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo-icon">📱</span>
+        <span class="logo-text">Mobi<span class="logo-accent">Verse</span></span>
+        <p>Your ultimate smartphone discovery platform.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#catalog">Catalog</a>
+        <a href="#compare">Compare</a>
+        <a href="#brands">Brands</a>
+      </div>
+      <div class="footer-copy">© 2025 MobiVerse. Built for phone lovers.</div>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
